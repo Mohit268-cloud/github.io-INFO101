@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mohit Mehta | My Work</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <p class="site-name">Mohit Mehta · Informatics Portfolio</p>
+  <nav><a href="index.html">About Me</a> <a href="work.html">My Work</a></nav>
+</header>
+
+<h1>My Work</h1>
+<p class="intro">Three projects from INFO-I101 this semester: a piece of generative art, a Strudel song, and an R analysis of The Mentalist.</p>
+
+<div class="my-work">
+
+<div class="work-card">
+  <h2>Generative Art: Truchet Tiles</h2>
+  <iframe src="https://editor.p5js.org/momehta/full/sG2dBXZaF" title="Truchet tile generative art sketch in p5.js"></iframe>
+  <p>Every cell in the grid holds the same tile of two quarter-circle arcs, and a weighted coin flip decides whether each one is rotated. Because the arcs always meet at the edge midpoints, those small random choices link up into long winding paths. Changing the rotation chance taught me how one variable can move a design from rigid and repeating to completely tangled. Click a tile to rotate it, or press R for a new pattern.</p>
+  <p class="open-link"><a href="https://editor.p5js.org/momehta/sketches/sG2dBXZaF" target="_blank">Open the sketch in the p5.js editor</a></p>
+</div>
+
+<div class="work-card">
+  <h2>Strudel Song</h2>
+  <iframe src="https://strudel.cc/#Ly8gPT09PT0gRFJVTVMgPT09PT0KJDogcygiPGJkIH4gc2QgfiwgYmQgYmQgc2Qgfj4gPGhoKjQsIGhoKjg%2BIikKICAuZ2FpbigwLjgpCgovLyA9PT09PSBCQVNTID09PT09CiQ6IG5vdGUoIjxjMiB%2BIGMyIGcxLCBmMiB%2BIGYyIGMyPiIpCiAgLnNvdW5kKCJzYXd0b290aCIpCiAgLmdhaW4oMC41KQoKLy8gPT09PT0gTUVMT0RZID09PT09CiQ6IG5vdGUoIjxjNCBlNCBnNCB%2BIGU0IGQ0IGM0IH4sIGU0IGc0IGI0IH4gZzQgZTQgZDQgfj4iKQogIC5zb3VuZCgicGlhbm8iKQogIC5nYWluKDAuNikKCi8vID09PT09IEVYVFJBIE1FTE9EWSA9PT09PQokOiBub3RlKCJjNSBbZTUgZzVdIH4gZzUgZTUgfiIpCiAgLnNvdW5kKCJ0cmlhbmdsZSIpCiAgLmdhaW4oMC4zNSk%3D" title="Strudel song with drums, bass, and two melody lines"></iframe>
+  <p>A chill track with four layers: drums, a sawtooth bass, a piano melody, and a higher triangle melody. After a friend said the melody got repetitive, I used alternation with &lt; &gt; so the drums, bass, and melody switch patterns from one cycle to the next. Press play in the window to listen.</p>
+  <p class="open-link"><a href="https://strudel.cc/#Ly8gPT09PT0gRFJVTVMgPT09PT0KJDogcygiPGJkIH4gc2QgfiwgYmQgYmQgc2Qgfj4gPGhoKjQsIGhoKjg%2BIikKICAuZ2FpbigwLjgpCgovLyA9PT09PSBCQVNTID09PT09CiQ6IG5vdGUoIjxjMiB%2BIGMyIGcxLCBmMiB%2BIGYyIGMyPiIpCiAgLnNvdW5kKCJzYXd0b290aCIpCiAgLmdhaW4oMC41KQoKLy8gPT09PT0gTUVMT0RZID09PT09CiQ6IG5vdGUoIjxjNCBlNCBnNCB%2BIGU0IGQ0IGM0IH4sIGU0IGc0IGI0IH4gZzQgZTQgZDQgfj4iKQogIC5zb3VuZCgicGlhbm8iKQogIC5nYWluKDAuNikKCi8vID09PT09IEVYVFJBIE1FTE9EWSA9PT09PQokOiBub3RlKCJjNSBbZTUgZzVdIH4gZzUgZTUgfiIpCiAgLnNvdW5kKCJ0cmlhbmdsZSIpCiAgLmdhaW4oMC4zNSk%3D" target="_blank">Open the song in Strudel</a></p>
+</div>
+
+<div class="work-card">
+  <h2>R Data Visualizations: The Mentalist</h2>
+  <p>I used episode ratings from TVmaze for all 151 episodes of The Mentalist to see how the show held up across its seven seasons.</p>
+
+  <figure>
+    <img src="https://wzwvcuvqaafpuhctllqw.supabase.co/storage/v1/object/public/trinket-assets/3688ef05-5298-4328-8840-129efbf0e38b/bd884e220cd93736d2fbcf5ec4c09702034eebc70e6146beddf6f0c11ababc2d.png" alt="Histogram of episode ratings for The Mentalist. Most of the 151 episodes fall between 7 and 8, with a longer tail of lower ratings down to about 5.6 and a top rating of about 9.1.">
+    <figcaption><strong>Episode ratings.</strong> Most episodes land between 7 and 8. The histogram is left-skewed, so the median (7.6) sits slightly above the mean (7.5).</figcaption>
+  </figure>
+
+  <figure>
+    <img src="https://wzwvcuvqaafpuhctllqw.supabase.co/storage/v1/object/public/trinket-assets/3688ef05-5298-4328-8840-129efbf0e38b/833126f4fb5c61948bb181ed5971df3ba7c26e1f624f9a9c07fa481089df7133.png" alt="Line graph of episode rating by episode order. Ratings peak in the early seasons, around 9, and drift downward to about 6 in the final season.">
+    <figcaption><strong>Ratings over time.</strong> The show peaks early (S02E08 hit 9.1) and slowly declines, with the final season averaging about 6.2. I was surprised, because I enjoyed the later seasons more.</figcaption>
+  </figure>
+
+  <figure>
+    <img src="https://wzwvcuvqaafpuhctllqw.supabase.co/storage/v1/object/public/trinket-assets/3688ef05-5298-4328-8840-129efbf0e38b/25fa16f644ae79f27332b27bc17433d6a2d26727ccbca5a2e75b45c49d8c7f8a.png" alt="Horizontal bar chart of how many episode descriptions mention each term: Murder 71, Lisbon 37, Red John 32, FBI 12.">
+    <figcaption><strong>Episode storylines.</strong> "Murder" shows up in 71 of 151 episode descriptions, about twice as often as Red John. That fits a case-of-the-week show where the Red John mystery runs in the background.</figcaption>
+  </figure>
+</div>
+
+</div>
+
+<section class="reflection">
+  <h2>Reflection</h2>
+  <p>The thread running through all three projects is that a few simple rules can produce something much bigger. A weighted coin flip turned identical tiles into winding paths, alternating patterns kept a short loop of notes from feeling repetitive, and a few lines of R turned 151 rows of ratings into a story about a show I love. Coming from finance, the R work felt the most useful, and I would like to keep exploring how data visualization can make a pattern obvious to someone at a glance.</p>
+</section>
+
+<footer><a href="index.html">Back to About Me</a></footer>
+</body>
+</html>
